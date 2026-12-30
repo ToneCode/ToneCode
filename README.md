@@ -3,7 +3,7 @@
 **SRE & Platform Engineer** · Kubernetes · Observability · Release Engineering  
 I make delivery boring in the best way: reliable releases, fast detection, faster recovery.
 
-📍 Cerritos, CA · Currently: Deployment & Release Engineer (contract) at Southern California Edison
+📍 Cerritos, CA · Currently: Deployment & Release Engineer (contract) at World Wide Technology.
 
 ### 📈 Impact
 - ⏱️ Cut **MTTR from 45 → under 20 minutes** as primary responder for 100+ production incidents a year
