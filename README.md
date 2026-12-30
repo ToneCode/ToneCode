@@ -1,40 +1,51 @@
-### Hello World, I'm Tony!👋
+## Hi, I'm Tony 👋
 
-```markdown
-Lifelong learner sharpening my tech skills daily! My North Star
-Accelerate delivery of dependable software—where availability, reliability, and scalability are non-negotiable
-🎓 Nucamp Backend/SQL/DevOps+Python  
-🏆 CKA | CNPA | Prepping CNPE (CNCF)
-🏆 Chasing all Red Hat certifications
-🤝 Open-source & Platform Engineering collabs  
-🔐 Need help mastering Container Security
-🚀 AMA: Automated Deployments😄
-He/Him | Fun fact* Also a Nurse, who likes to travel 🩺
-#PlatformEngineering #InternalDeveloperPlatform #DevEx #Kubernetes
-```
-## ✉️ Find me on:
-<p align="left">
- <a href="https://github.com/ToneCode/" target="_blank" rel="noopener noreferrer"> <img src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" alt="Python" height="25" style="vertical-align:top; margin:4px"> </a>
- <a href="https://linkedin.com/in/anthonywilliams314" target="_blank" rel="noopener noreferrer"> <img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" alt="Python" height="25" style="vertical-align:top; margin:4px"></a>
- <a href="mailto:anthonywilliams314c@gmail.com"> <img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" alt="Python" height="25" style="vertical-align:top; margin:4px"></a>
-</p>
-<br />
+**SRE & Platform Engineer** · Kubernetes · Observability · Release Engineering
+I make delivery boring in the best way: reliable releases, fast detection, faster recovery.
 
-## 🧰 Languages and Tools:
-<p align="center">
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" style="max-width: 100%;">
-<img align="left" alt="python" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" style="max-width: 100%;">
-<img align="left" alt="flask" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/flask/flask.png" style="max-width: 100%;">
-<img align="left" alt="CSharp" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/csharp/csharp.png" style="max-width: 100%;">
-<img align="left" alt="Node.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" style="max-width: 100%;">
-<img align="left" alt="SQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" style="max-width: 100%;">
-<img align="left" alt="postgreSQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/postgresql/postgresql.png" style="max-width: 100%;">
-<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" style="max-width: 100%;">
-<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" style="max-width: 100%;">
-<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" style="max-width: 100%;">
-<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" style="max-width: 100%;">
-<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" style="max-width: 100%;">
-<img align="left" alt="Docker" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/docker/docker.png" style="max-width: 100%;">
-<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" style="max-width: 100%;">
-</p>
+📍 Cerritos, CA · Currently: Deployment & Release Engineer (contract) at Southern California Edison
 
+### 📈 Impact
+- ⏱️ Cut **MTTR from 45 → under 20 minutes** as primary responder for 100+ production incidents a year
+- 🔔 Reduced **MTTD by 35%** with Splunk alerting across 500+ devices, and cut **alert noise by 60%**
+- 🎯 Ran **99.95% availability SLOs** with error budgets, reducing unplanned downtime **25% quarter over quarter**
+- ✅ **98% change success rate** across 50+ CAB-reviewed changes per quarter, zero high-sev incidents from approved changes
+- 🚀 Cut **deployment time 50% (2h → 1h)** with Jenkins + Docker CI/CD automation
+
+### 🏆 Certifications & Kubestronaut Journey
+| Cert | Status |
+|---|---|
+| CKA · Certified Kubernetes Administrator | ✅ |
+| CNPA · Certified Cloud Native Platform Engineering Associate | ✅ |
+| CKNE · Certified Kubernetes Network Engineer | 🔄 In progress |
+| CNPE · Certified Cloud Native Platform Engineer | 🎯 Next |
+
+### 🔨 Currently Building
+- **CKNE practice lab**: kind + Cilium + Hubble + Gateway API, with self-grading break/fix scenarios for every exam domain
+
+### 🧰 Stack
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Cilium](https://img.shields.io/badge/Cilium-F8C517?style=flat&logo=cilium&logoColor=black)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+
+### 🤝 Let's connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/anthonywilliams314)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:anthonywilliams314c@gmail.com)
+
+Happy to talk Kubernetes networking, observability, and automated deployments.
+
+<sub>He/Him · Fun fact: I'm also a licensed nurse who loves to travel 🩺✈️</sub>
