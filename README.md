@@ -1,6 +1,6 @@
 ## Hi, I'm Tony 👋
 
-**SRE & Platform Engineer** · Kubernetes · Observability · Release Engineering
+**SRE & Platform Engineer** · Kubernetes · Observability · Release Engineering  
 I make delivery boring in the best way: reliable releases, fast detection, faster recovery.
 
 📍 Cerritos, CA · Currently: Deployment & Release Engineer (contract) at Southern California Edison
